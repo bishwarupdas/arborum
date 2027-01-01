@@ -1,0 +1,16 @@
+check,observed,expected
+manifest files SHA-256 verified,71,71
+district_hour_reanalysis rows,11424,11424
+state_hour_reanalysis rows,504,504
+forecast runs,10,10
+district_hour_forecast rows,45696,
+state_hour_forecast rows,2016,
+ERA5 snapped cells on 0.25deg grid,679,679
+reanalysis null cells (all vars),0,0
+forecast null cells (all vars),0,0
+corrected district-hours (version>1),0,
+temp range C,11.9..33.9,plausible
+GHI max W/m2,875.0,<=1200
+precip max mm/h,0.04,>=0
+dewpoint>temp rows,0,0
+fallback districts,2,2

@@ -1,0 +1,23 @@
+metric,segment,model,value,unit,n,detail
+block_count,capped,none,646.0,blocks,2016,actual price >= Rs 10/kWh
+block_share,capped,none,32.04365079365079,pct_of_blocks,2016,actual price >= Rs 10/kWh
+mae,capped,persistence,17.309729102167186,paise_per_kwh,646,actual price >= Rs 10/kWh
+mae,capped,quantile_gbm,31.059173176497342,paise_per_kwh,646,actual price >= Rs 10/kWh
+range_coverage,capped,quantile_gbm_q10_q90,94.27244582043343,pct_of_blocks,646,share of blocks with q10 <= actual <= q90; actual price >= Rs 10/kWh
+block_count,uncapped,none,1370.0,blocks,2016,actual price < Rs 10/kWh
+block_share,uncapped,none,67.9563492063492,pct_of_blocks,2016,actual price < Rs 10/kWh
+mae,uncapped,persistence,56.62356861313868,paise_per_kwh,1370,actual price < Rs 10/kWh
+mae,uncapped,quantile_gbm,52.84883922360826,paise_per_kwh,1370,actual price < Rs 10/kWh
+range_coverage,uncapped,quantile_gbm_q10_q90,71.60583941605839,pct_of_blocks,1370,share of blocks with q10 <= actual <= q90; actual price < Rs 10/kWh
+block_count,all,none,2016.0,blocks,2016,all blocks
+block_share,all,none,100.0,pct_of_blocks,2016,all blocks
+mae,all,persistence,44.025979166666666,paise_per_kwh,2016,all blocks
+mae,all,quantile_gbm,45.86663472636935,paise_per_kwh,2016,all blocks
+range_coverage,all,quantile_gbm_q10_q90,78.86904761904762,pct_of_blocks,2016,share of blocks with q10 <= actual <= q90; all blocks
+quantile_crossing_count,all,quantile_gbm_q10_q90,1.0,blocks,2016,blocks with q10 > q90 (crossed quantiles); counted as outside the range
+days_won,all,persistence,12.0,days,21,days with lower daily MAE than quantile GBM
+days_won,all,quantile_gbm,9.0,days,21,days with lower daily MAE than persistence
+days_tied,all,none,0.0,days,21,days with equal daily MAE
+daily_mae_gap_mean,all,quantile_gbm_minus_persistence,1.8406555597026797,paise_per_kwh,21,"whole-day bootstrap, 10000 resamples of 21 days with replacement, seed 42; gap = quantile GBM daily MAE - persistence daily MAE"
+daily_mae_gap_ci95_low,all,quantile_gbm_minus_persistence,-6.8419254932154185,paise_per_kwh,21,"whole-day bootstrap, 10000 resamples of 21 days with replacement, seed 42; gap = quantile GBM daily MAE - persistence daily MAE"
+daily_mae_gap_ci95_high,all,quantile_gbm_minus_persistence,13.51814893996481,paise_per_kwh,21,"whole-day bootstrap, 10000 resamples of 21 days with replacement, seed 42; gap = quantile GBM daily MAE - persistence daily MAE"

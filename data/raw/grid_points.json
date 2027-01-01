@@ -1,0 +1,5458 @@
+[
+ {
+  "state_code": "GA",
+  "district": "North Goa",
+  "lat": 15.5,
+  "lon": 74.0,
+  "weight": 0.9636,
+  "fallback": 0
+ },
+ {
+  "state_code": "GA",
+  "district": "North Goa",
+  "lat": 15.5,
+  "lon": 74.25,
+  "weight": 0.9636,
+  "fallback": 0
+ },
+ {
+  "state_code": "GA",
+  "district": "South Goa",
+  "lat": 15.0,
+  "lon": 74.25,
+  "weight": 0.9659,
+  "fallback": 0
+ },
+ {
+  "state_code": "GA",
+  "district": "South Goa",
+  "lat": 15.25,
+  "lon": 74.0,
+  "weight": 0.9648,
+  "fallback": 0
+ },
+ {
+  "state_code": "GA",
+  "district": "South Goa",
+  "lat": 15.25,
+  "lon": 74.25,
+  "weight": 0.9648,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Bagalkot",
+  "lat": 16.0,
+  "lon": 75.5,
+  "weight": 0.9613,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Bagalkot",
+  "lat": 16.0,
+  "lon": 75.75,
+  "weight": 0.9613,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Bagalkot",
+  "lat": 16.0,
+  "lon": 76.25,
+  "weight": 0.9613,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Bagalkot",
+  "lat": 16.25,
+  "lon": 75.25,
+  "weight": 0.96,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Bagalkot",
+  "lat": 16.25,
+  "lon": 75.5,
+  "weight": 0.96,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Bagalkot",
+  "lat": 16.25,
+  "lon": 75.75,
+  "weight": 0.96,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Bagalkot",
+  "lat": 16.25,
+  "lon": 76.0,
+  "weight": 0.96,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Bagalkot",
+  "lat": 16.5,
+  "lon": 75.0,
+  "weight": 0.9588,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Bagalkot",
+  "lat": 16.5,
+  "lon": 75.25,
+  "weight": 0.9588,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Bangalore",
+  "lat": 12.75,
+  "lon": 77.5,
+  "weight": 0.9753,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Bangalore",
+  "lat": 12.75,
+  "lon": 77.75,
+  "weight": 0.9753,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Bangalore",
+  "lat": 13.0,
+  "lon": 77.5,
+  "weight": 0.9744,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Bangalore Rural",
+  "lat": 13.0,
+  "lon": 77.75,
+  "weight": 0.9744,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Bangalore Rural",
+  "lat": 13.25,
+  "lon": 77.25,
+  "weight": 0.9734,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Bangalore Rural",
+  "lat": 13.25,
+  "lon": 77.5,
+  "weight": 0.9734,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Bangalore Rural",
+  "lat": 13.25,
+  "lon": 77.75,
+  "weight": 0.9734,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Belgaum",
+  "lat": 15.5,
+  "lon": 74.5,
+  "weight": 0.9636,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Belgaum",
+  "lat": 15.5,
+  "lon": 74.75,
+  "weight": 0.9636,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Belgaum",
+  "lat": 15.75,
+  "lon": 74.5,
+  "weight": 0.9625,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Belgaum",
+  "lat": 15.75,
+  "lon": 74.75,
+  "weight": 0.9625,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Belgaum",
+  "lat": 15.75,
+  "lon": 75.0,
+  "weight": 0.9625,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Belgaum",
+  "lat": 15.75,
+  "lon": 75.25,
+  "weight": 0.9625,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Belgaum",
+  "lat": 16.0,
+  "lon": 74.5,
+  "weight": 0.9613,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Belgaum",
+  "lat": 16.0,
+  "lon": 74.75,
+  "weight": 0.9613,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Belgaum",
+  "lat": 16.0,
+  "lon": 75.0,
+  "weight": 0.9613,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Belgaum",
+  "lat": 16.0,
+  "lon": 75.25,
+  "weight": 0.9613,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Belgaum",
+  "lat": 16.25,
+  "lon": 74.5,
+  "weight": 0.96,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Belgaum",
+  "lat": 16.25,
+  "lon": 74.75,
+  "weight": 0.96,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Belgaum",
+  "lat": 16.25,
+  "lon": 75.0,
+  "weight": 0.96,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Belgaum",
+  "lat": 16.5,
+  "lon": 74.5,
+  "weight": 0.9588,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Belgaum",
+  "lat": 16.5,
+  "lon": 74.75,
+  "weight": 0.9588,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Belgaum",
+  "lat": 16.75,
+  "lon": 75.0,
+  "weight": 0.9576,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Belgaum",
+  "lat": 16.75,
+  "lon": 75.25,
+  "weight": 0.9576,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Bellary",
+  "lat": 14.75,
+  "lon": 75.75,
+  "weight": 0.967,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Bellary",
+  "lat": 14.75,
+  "lon": 76.25,
+  "weight": 0.967,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Bellary",
+  "lat": 14.75,
+  "lon": 76.5,
+  "weight": 0.967,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Bellary",
+  "lat": 15.0,
+  "lon": 76.0,
+  "weight": 0.9659,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Bellary",
+  "lat": 15.0,
+  "lon": 76.25,
+  "weight": 0.9659,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Bellary",
+  "lat": 15.0,
+  "lon": 76.5,
+  "weight": 0.9659,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Bellary",
+  "lat": 15.0,
+  "lon": 76.75,
+  "weight": 0.9659,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Bellary",
+  "lat": 15.25,
+  "lon": 76.5,
+  "weight": 0.9648,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Bellary",
+  "lat": 15.25,
+  "lon": 76.75,
+  "weight": 0.9648,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Bellary",
+  "lat": 15.25,
+  "lon": 77.0,
+  "weight": 0.9648,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Bellary",
+  "lat": 15.75,
+  "lon": 77.0,
+  "weight": 0.9625,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Bidar",
+  "lat": 17.75,
+  "lon": 76.75,
+  "weight": 0.9524,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Bidar",
+  "lat": 17.75,
+  "lon": 77.0,
+  "weight": 0.9524,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Bidar",
+  "lat": 17.75,
+  "lon": 77.25,
+  "weight": 0.9524,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Bidar",
+  "lat": 17.75,
+  "lon": 77.5,
+  "weight": 0.9524,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Bidar",
+  "lat": 18.0,
+  "lon": 77.0,
+  "weight": 0.9511,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Bidar",
+  "lat": 18.0,
+  "lon": 77.25,
+  "weight": 0.9511,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Bidar",
+  "lat": 18.0,
+  "lon": 77.5,
+  "weight": 0.9511,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Bidar",
+  "lat": 18.25,
+  "lon": 77.25,
+  "weight": 0.9497,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Bidar",
+  "lat": 18.25,
+  "lon": 77.5,
+  "weight": 0.9497,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Bijapur",
+  "lat": 16.25,
+  "lon": 76.25,
+  "weight": 0.96,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Bijapur",
+  "lat": 16.5,
+  "lon": 75.5,
+  "weight": 0.9588,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Bijapur",
+  "lat": 16.5,
+  "lon": 75.75,
+  "weight": 0.9588,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Bijapur",
+  "lat": 16.5,
+  "lon": 76.0,
+  "weight": 0.9588,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Bijapur",
+  "lat": 16.5,
+  "lon": 76.25,
+  "weight": 0.9588,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Bijapur",
+  "lat": 16.75,
+  "lon": 75.5,
+  "weight": 0.9576,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Bijapur",
+  "lat": 16.75,
+  "lon": 75.75,
+  "weight": 0.9576,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Bijapur",
+  "lat": 16.75,
+  "lon": 76.0,
+  "weight": 0.9576,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Bijapur",
+  "lat": 16.75,
+  "lon": 76.25,
+  "weight": 0.9576,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Bijapur",
+  "lat": 17.0,
+  "lon": 75.75,
+  "weight": 0.9563,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Bijapur",
+  "lat": 17.0,
+  "lon": 76.0,
+  "weight": 0.9563,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Bijapur",
+  "lat": 17.0,
+  "lon": 76.25,
+  "weight": 0.9563,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Bijapur",
+  "lat": 17.25,
+  "lon": 75.75,
+  "weight": 0.955,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Bijapur",
+  "lat": 17.25,
+  "lon": 76.0,
+  "weight": 0.955,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Chamarajanagar",
+  "lat": 11.75,
+  "lon": 76.5,
+  "weight": 0.979,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Chamarajanagar",
+  "lat": 11.75,
+  "lon": 76.75,
+  "weight": 0.979,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Chamarajanagar",
+  "lat": 12.0,
+  "lon": 76.75,
+  "weight": 0.9781,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Chamarajanagar",
+  "lat": 12.0,
+  "lon": 77.0,
+  "weight": 0.9781,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Chamarajanagar",
+  "lat": 12.0,
+  "lon": 77.25,
+  "weight": 0.9781,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Chamarajanagar",
+  "lat": 12.0,
+  "lon": 77.5,
+  "weight": 0.9781,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Chamarajanagar",
+  "lat": 12.25,
+  "lon": 77.25,
+  "weight": 0.9772,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Chikkaballapura",
+  "lat": 13.5,
+  "lon": 77.5,
+  "weight": 0.9724,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Chikkaballapura",
+  "lat": 13.5,
+  "lon": 77.75,
+  "weight": 0.9724,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Chikkaballapura",
+  "lat": 13.5,
+  "lon": 78.0,
+  "weight": 0.9724,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Chikkaballapura",
+  "lat": 13.75,
+  "lon": 77.75,
+  "weight": 0.9713,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Chikkaballapura",
+  "lat": 13.75,
+  "lon": 78.0,
+  "weight": 0.9713,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Chikmagalur",
+  "lat": 13.25,
+  "lon": 75.25,
+  "weight": 0.9734,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Chikmagalur",
+  "lat": 13.25,
+  "lon": 75.5,
+  "weight": 0.9734,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Chikmagalur",
+  "lat": 13.25,
+  "lon": 75.75,
+  "weight": 0.9734,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Chikmagalur",
+  "lat": 13.5,
+  "lon": 75.25,
+  "weight": 0.9724,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Chikmagalur",
+  "lat": 13.5,
+  "lon": 75.5,
+  "weight": 0.9724,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Chikmagalur",
+  "lat": 13.5,
+  "lon": 75.75,
+  "weight": 0.9724,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Chikmagalur",
+  "lat": 13.5,
+  "lon": 76.0,
+  "weight": 0.9724,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Chikmagalur",
+  "lat": 13.75,
+  "lon": 75.75,
+  "weight": 0.9713,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Chikmagalur",
+  "lat": 13.75,
+  "lon": 76.0,
+  "weight": 0.9713,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Chitradurga",
+  "lat": 13.75,
+  "lon": 76.25,
+  "weight": 0.9713,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Chitradurga",
+  "lat": 13.75,
+  "lon": 76.5,
+  "weight": 0.9713,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Chitradurga",
+  "lat": 14.0,
+  "lon": 76.25,
+  "weight": 0.9703,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Chitradurga",
+  "lat": 14.0,
+  "lon": 76.5,
+  "weight": 0.9703,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Chitradurga",
+  "lat": 14.0,
+  "lon": 76.75,
+  "weight": 0.9703,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Chitradurga",
+  "lat": 14.25,
+  "lon": 76.25,
+  "weight": 0.9692,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Chitradurga",
+  "lat": 14.25,
+  "lon": 76.5,
+  "weight": 0.9692,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Chitradurga",
+  "lat": 14.25,
+  "lon": 76.75,
+  "weight": 0.9692,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Chitradurga",
+  "lat": 14.5,
+  "lon": 76.5,
+  "weight": 0.9681,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Chitradurga",
+  "lat": 14.5,
+  "lon": 76.75,
+  "weight": 0.9681,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Chitradurga",
+  "lat": 14.75,
+  "lon": 76.75,
+  "weight": 0.967,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Dakshina Kannada",
+  "lat": 12.5,
+  "lon": 75.5,
+  "weight": 0.9763,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Dakshina Kannada",
+  "lat": 12.75,
+  "lon": 75.0,
+  "weight": 0.9753,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Dakshina Kannada",
+  "lat": 12.75,
+  "lon": 75.25,
+  "weight": 0.9753,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Dakshina Kannada",
+  "lat": 12.75,
+  "lon": 75.5,
+  "weight": 0.9753,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Dakshina Kannada",
+  "lat": 13.0,
+  "lon": 75.0,
+  "weight": 0.9744,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Dakshina Kannada",
+  "lat": 13.0,
+  "lon": 75.25,
+  "weight": 0.9744,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Dakshina Kannada",
+  "lat": 13.0,
+  "lon": 75.5,
+  "weight": 0.9744,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Davanagere",
+  "lat": 14.0,
+  "lon": 76.0,
+  "weight": 0.9703,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Davanagere",
+  "lat": 14.25,
+  "lon": 75.75,
+  "weight": 0.9692,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Davanagere",
+  "lat": 14.25,
+  "lon": 76.0,
+  "weight": 0.9692,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Davanagere",
+  "lat": 14.5,
+  "lon": 75.75,
+  "weight": 0.9681,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Davanagere",
+  "lat": 14.5,
+  "lon": 76.0,
+  "weight": 0.9681,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Davanagere",
+  "lat": 14.5,
+  "lon": 76.25,
+  "weight": 0.9681,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Davanagere",
+  "lat": 14.75,
+  "lon": 76.0,
+  "weight": 0.967,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Dharwad",
+  "lat": 15.25,
+  "lon": 75.0,
+  "weight": 0.9648,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Dharwad",
+  "lat": 15.25,
+  "lon": 75.25,
+  "weight": 0.9648,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Dharwad",
+  "lat": 15.5,
+  "lon": 75.0,
+  "weight": 0.9636,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Dharwad",
+  "lat": 15.5,
+  "lon": 75.25,
+  "weight": 0.9636,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Gadag",
+  "lat": 15.0,
+  "lon": 75.75,
+  "weight": 0.9659,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Gadag",
+  "lat": 15.25,
+  "lon": 75.5,
+  "weight": 0.9648,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Gadag",
+  "lat": 15.25,
+  "lon": 75.75,
+  "weight": 0.9648,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Gadag",
+  "lat": 15.5,
+  "lon": 75.5,
+  "weight": 0.9636,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Gadag",
+  "lat": 15.5,
+  "lon": 75.75,
+  "weight": 0.9636,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Gadag",
+  "lat": 15.75,
+  "lon": 75.5,
+  "weight": 0.9625,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Gadag",
+  "lat": 15.75,
+  "lon": 75.75,
+  "weight": 0.9625,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Gadag",
+  "lat": 15.75,
+  "lon": 76.0,
+  "weight": 0.9625,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Gulbarga",
+  "lat": 16.75,
+  "lon": 76.5,
+  "weight": 0.9576,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Gulbarga",
+  "lat": 17.0,
+  "lon": 76.5,
+  "weight": 0.9563,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Gulbarga",
+  "lat": 17.0,
+  "lon": 76.75,
+  "weight": 0.9563,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Gulbarga",
+  "lat": 17.0,
+  "lon": 77.0,
+  "weight": 0.9563,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Gulbarga",
+  "lat": 17.0,
+  "lon": 77.25,
+  "weight": 0.9563,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Gulbarga",
+  "lat": 17.25,
+  "lon": 76.25,
+  "weight": 0.955,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Gulbarga",
+  "lat": 17.25,
+  "lon": 76.5,
+  "weight": 0.955,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Gulbarga",
+  "lat": 17.25,
+  "lon": 76.75,
+  "weight": 0.955,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Gulbarga",
+  "lat": 17.25,
+  "lon": 77.0,
+  "weight": 0.955,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Gulbarga",
+  "lat": 17.25,
+  "lon": 77.25,
+  "weight": 0.955,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Gulbarga",
+  "lat": 17.5,
+  "lon": 76.5,
+  "weight": 0.9537,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Gulbarga",
+  "lat": 17.5,
+  "lon": 76.75,
+  "weight": 0.9537,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Gulbarga",
+  "lat": 17.5,
+  "lon": 77.0,
+  "weight": 0.9537,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Gulbarga",
+  "lat": 17.5,
+  "lon": 77.25,
+  "weight": 0.9537,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Gulbarga",
+  "lat": 17.5,
+  "lon": 77.5,
+  "weight": 0.9537,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Hassan",
+  "lat": 12.75,
+  "lon": 75.75,
+  "weight": 0.9753,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Hassan",
+  "lat": 12.75,
+  "lon": 76.0,
+  "weight": 0.9753,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Hassan",
+  "lat": 12.75,
+  "lon": 76.25,
+  "weight": 0.9753,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Hassan",
+  "lat": 13.0,
+  "lon": 75.75,
+  "weight": 0.9744,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Hassan",
+  "lat": 13.0,
+  "lon": 76.0,
+  "weight": 0.9744,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Hassan",
+  "lat": 13.0,
+  "lon": 76.25,
+  "weight": 0.9744,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Hassan",
+  "lat": 13.0,
+  "lon": 76.5,
+  "weight": 0.9744,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Hassan",
+  "lat": 13.25,
+  "lon": 76.0,
+  "weight": 0.9734,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Hassan",
+  "lat": 13.25,
+  "lon": 76.25,
+  "weight": 0.9734,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Hassan",
+  "lat": 13.5,
+  "lon": 76.25,
+  "weight": 0.9724,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Haveri",
+  "lat": 14.5,
+  "lon": 75.5,
+  "weight": 0.9681,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Haveri",
+  "lat": 14.75,
+  "lon": 75.25,
+  "weight": 0.967,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Haveri",
+  "lat": 14.75,
+  "lon": 75.5,
+  "weight": 0.967,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Haveri",
+  "lat": 15.0,
+  "lon": 75.25,
+  "weight": 0.9659,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Haveri",
+  "lat": 15.0,
+  "lon": 75.5,
+  "weight": 0.9659,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Kodagu",
+  "lat": 12.0,
+  "lon": 76.0,
+  "weight": 0.9781,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Kodagu",
+  "lat": 12.25,
+  "lon": 75.75,
+  "weight": 0.9772,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Kodagu",
+  "lat": 12.25,
+  "lon": 76.0,
+  "weight": 0.9772,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Kodagu",
+  "lat": 12.5,
+  "lon": 75.75,
+  "weight": 0.9763,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Kolar",
+  "lat": 13.0,
+  "lon": 78.0,
+  "weight": 0.9744,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Kolar",
+  "lat": 13.0,
+  "lon": 78.25,
+  "weight": 0.9744,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Kolar",
+  "lat": 13.25,
+  "lon": 78.0,
+  "weight": 0.9734,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Kolar",
+  "lat": 13.25,
+  "lon": 78.25,
+  "weight": 0.9734,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Kolar",
+  "lat": 13.25,
+  "lon": 78.5,
+  "weight": 0.9734,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Kolar",
+  "lat": 13.5,
+  "lon": 78.25,
+  "weight": 0.9724,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Koppal",
+  "lat": 15.25,
+  "lon": 76.0,
+  "weight": 0.9648,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Koppal",
+  "lat": 15.25,
+  "lon": 76.25,
+  "weight": 0.9648,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Koppal",
+  "lat": 15.5,
+  "lon": 76.0,
+  "weight": 0.9636,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Koppal",
+  "lat": 15.5,
+  "lon": 76.25,
+  "weight": 0.9636,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Koppal",
+  "lat": 15.5,
+  "lon": 76.5,
+  "weight": 0.9636,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Koppal",
+  "lat": 15.5,
+  "lon": 76.75,
+  "weight": 0.9636,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Koppal",
+  "lat": 15.75,
+  "lon": 76.25,
+  "weight": 0.9625,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Koppal",
+  "lat": 16.0,
+  "lon": 76.0,
+  "weight": 0.9613,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Mandya",
+  "lat": 12.25,
+  "lon": 77.0,
+  "weight": 0.9772,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Mandya",
+  "lat": 12.5,
+  "lon": 76.5,
+  "weight": 0.9763,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Mandya",
+  "lat": 12.5,
+  "lon": 76.75,
+  "weight": 0.9763,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Mandya",
+  "lat": 12.5,
+  "lon": 77.0,
+  "weight": 0.9763,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Mandya",
+  "lat": 12.75,
+  "lon": 76.5,
+  "weight": 0.9753,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Mandya",
+  "lat": 12.75,
+  "lon": 76.75,
+  "weight": 0.9753,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Mandya",
+  "lat": 12.75,
+  "lon": 77.0,
+  "weight": 0.9753,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Mandya",
+  "lat": 13.0,
+  "lon": 76.75,
+  "weight": 0.9744,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Mysore",
+  "lat": 12.0,
+  "lon": 76.25,
+  "weight": 0.9781,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Mysore",
+  "lat": 12.0,
+  "lon": 76.5,
+  "weight": 0.9781,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Mysore",
+  "lat": 12.25,
+  "lon": 76.25,
+  "weight": 0.9772,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Mysore",
+  "lat": 12.25,
+  "lon": 76.5,
+  "weight": 0.9772,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Mysore",
+  "lat": 12.25,
+  "lon": 76.75,
+  "weight": 0.9772,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Mysore",
+  "lat": 12.5,
+  "lon": 76.0,
+  "weight": 0.9763,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Mysore",
+  "lat": 12.5,
+  "lon": 76.25,
+  "weight": 0.9763,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Raichur",
+  "lat": 15.75,
+  "lon": 76.5,
+  "weight": 0.9625,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Raichur",
+  "lat": 15.75,
+  "lon": 76.75,
+  "weight": 0.9625,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Raichur",
+  "lat": 16.0,
+  "lon": 76.5,
+  "weight": 0.9613,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Raichur",
+  "lat": 16.0,
+  "lon": 76.75,
+  "weight": 0.9613,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Raichur",
+  "lat": 16.0,
+  "lon": 77.0,
+  "weight": 0.9613,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Raichur",
+  "lat": 16.0,
+  "lon": 77.25,
+  "weight": 0.9613,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Raichur",
+  "lat": 16.0,
+  "lon": 77.5,
+  "weight": 0.9613,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Raichur",
+  "lat": 16.25,
+  "lon": 76.5,
+  "weight": 0.96,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Raichur",
+  "lat": 16.25,
+  "lon": 76.75,
+  "weight": 0.96,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Raichur",
+  "lat": 16.25,
+  "lon": 77.0,
+  "weight": 0.96,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Raichur",
+  "lat": 16.25,
+  "lon": 77.25,
+  "weight": 0.96,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Raichur",
+  "lat": 16.5,
+  "lon": 77.0,
+  "weight": 0.9588,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Ramanagara",
+  "lat": 12.5,
+  "lon": 77.25,
+  "weight": 0.9763,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Ramanagara",
+  "lat": 12.5,
+  "lon": 77.5,
+  "weight": 0.9763,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Ramanagara",
+  "lat": 12.75,
+  "lon": 77.25,
+  "weight": 0.9753,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Ramanagara",
+  "lat": 13.0,
+  "lon": 77.25,
+  "weight": 0.9744,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Shimoga",
+  "lat": 13.75,
+  "lon": 75.0,
+  "weight": 0.9713,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Shimoga",
+  "lat": 13.75,
+  "lon": 75.25,
+  "weight": 0.9713,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Shimoga",
+  "lat": 13.75,
+  "lon": 75.5,
+  "weight": 0.9713,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Shimoga",
+  "lat": 14.0,
+  "lon": 74.75,
+  "weight": 0.9703,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Shimoga",
+  "lat": 14.0,
+  "lon": 75.0,
+  "weight": 0.9703,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Shimoga",
+  "lat": 14.0,
+  "lon": 75.25,
+  "weight": 0.9703,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Shimoga",
+  "lat": 14.0,
+  "lon": 75.5,
+  "weight": 0.9703,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Shimoga",
+  "lat": 14.0,
+  "lon": 75.75,
+  "weight": 0.9703,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Shimoga",
+  "lat": 14.25,
+  "lon": 74.75,
+  "weight": 0.9692,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Shimoga",
+  "lat": 14.25,
+  "lon": 75.0,
+  "weight": 0.9692,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Shimoga",
+  "lat": 14.25,
+  "lon": 75.25,
+  "weight": 0.9692,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Shimoga",
+  "lat": 14.25,
+  "lon": 75.5,
+  "weight": 0.9692,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Shimoga",
+  "lat": 14.5,
+  "lon": 75.25,
+  "weight": 0.9681,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Tumkur",
+  "lat": 13.0,
+  "lon": 77.0,
+  "weight": 0.9744,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Tumkur",
+  "lat": 13.25,
+  "lon": 76.5,
+  "weight": 0.9734,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Tumkur",
+  "lat": 13.25,
+  "lon": 76.75,
+  "weight": 0.9734,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Tumkur",
+  "lat": 13.25,
+  "lon": 77.0,
+  "weight": 0.9734,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Tumkur",
+  "lat": 13.5,
+  "lon": 76.5,
+  "weight": 0.9724,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Tumkur",
+  "lat": 13.5,
+  "lon": 76.75,
+  "weight": 0.9724,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Tumkur",
+  "lat": 13.5,
+  "lon": 77.0,
+  "weight": 0.9724,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Tumkur",
+  "lat": 13.5,
+  "lon": 77.25,
+  "weight": 0.9724,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Tumkur",
+  "lat": 13.75,
+  "lon": 76.75,
+  "weight": 0.9713,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Tumkur",
+  "lat": 13.75,
+  "lon": 77.25,
+  "weight": 0.9713,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Tumkur",
+  "lat": 14.25,
+  "lon": 77.25,
+  "weight": 0.9692,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Tumkur",
+  "lat": 14.25,
+  "lon": 77.5,
+  "weight": 0.9692,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Udupi",
+  "lat": 13.25,
+  "lon": 74.75,
+  "weight": 0.9734,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Udupi",
+  "lat": 13.25,
+  "lon": 75.0,
+  "weight": 0.9734,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Udupi",
+  "lat": 13.5,
+  "lon": 74.75,
+  "weight": 0.9724,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Udupi",
+  "lat": 13.5,
+  "lon": 75.0,
+  "weight": 0.9724,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Udupi",
+  "lat": 13.75,
+  "lon": 74.75,
+  "weight": 0.9713,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Uttara Kannada",
+  "lat": 14.25,
+  "lon": 74.5,
+  "weight": 0.9692,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Uttara Kannada",
+  "lat": 14.5,
+  "lon": 74.5,
+  "weight": 0.9681,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Uttara Kannada",
+  "lat": 14.5,
+  "lon": 74.75,
+  "weight": 0.9681,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Uttara Kannada",
+  "lat": 14.5,
+  "lon": 75.0,
+  "weight": 0.9681,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Uttara Kannada",
+  "lat": 14.75,
+  "lon": 74.25,
+  "weight": 0.967,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Uttara Kannada",
+  "lat": 14.75,
+  "lon": 74.5,
+  "weight": 0.967,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Uttara Kannada",
+  "lat": 14.75,
+  "lon": 74.75,
+  "weight": 0.967,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Uttara Kannada",
+  "lat": 14.75,
+  "lon": 75.0,
+  "weight": 0.967,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Uttara Kannada",
+  "lat": 15.0,
+  "lon": 74.5,
+  "weight": 0.9659,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Uttara Kannada",
+  "lat": 15.0,
+  "lon": 74.75,
+  "weight": 0.9659,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Uttara Kannada",
+  "lat": 15.0,
+  "lon": 75.0,
+  "weight": 0.9659,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Uttara Kannada",
+  "lat": 15.25,
+  "lon": 74.5,
+  "weight": 0.9648,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Uttara Kannada",
+  "lat": 15.25,
+  "lon": 74.75,
+  "weight": 0.9648,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Yadgir",
+  "lat": 16.5,
+  "lon": 76.5,
+  "weight": 0.9588,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Yadgir",
+  "lat": 16.5,
+  "lon": 76.75,
+  "weight": 0.9588,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Yadgir",
+  "lat": 16.5,
+  "lon": 77.25,
+  "weight": 0.9588,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Yadgir",
+  "lat": 16.75,
+  "lon": 76.75,
+  "weight": 0.9576,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Yadgir",
+  "lat": 16.75,
+  "lon": 77.0,
+  "weight": 0.9576,
+  "fallback": 0
+ },
+ {
+  "state_code": "KA",
+  "district": "Yadgir",
+  "lat": 16.75,
+  "lon": 77.25,
+  "weight": 0.9576,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Ahmadnagar",
+  "lat": 18.5,
+  "lon": 74.75,
+  "weight": 0.9483,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Ahmadnagar",
+  "lat": 18.5,
+  "lon": 75.0,
+  "weight": 0.9483,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Ahmadnagar",
+  "lat": 18.75,
+  "lon": 74.5,
+  "weight": 0.9469,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Ahmadnagar",
+  "lat": 18.75,
+  "lon": 74.75,
+  "weight": 0.9469,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Ahmadnagar",
+  "lat": 18.75,
+  "lon": 75.0,
+  "weight": 0.9469,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Ahmadnagar",
+  "lat": 19.0,
+  "lon": 74.25,
+  "weight": 0.9455,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Ahmadnagar",
+  "lat": 19.0,
+  "lon": 74.5,
+  "weight": 0.9455,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Ahmadnagar",
+  "lat": 19.0,
+  "lon": 74.75,
+  "weight": 0.9455,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Ahmadnagar",
+  "lat": 19.25,
+  "lon": 74.25,
+  "weight": 0.9441,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Ahmadnagar",
+  "lat": 19.25,
+  "lon": 74.5,
+  "weight": 0.9441,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Ahmadnagar",
+  "lat": 19.25,
+  "lon": 74.75,
+  "weight": 0.9441,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Ahmadnagar",
+  "lat": 19.25,
+  "lon": 75.0,
+  "weight": 0.9441,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Ahmadnagar",
+  "lat": 19.25,
+  "lon": 75.25,
+  "weight": 0.9441,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Ahmadnagar",
+  "lat": 19.5,
+  "lon": 73.75,
+  "weight": 0.9426,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Ahmadnagar",
+  "lat": 19.5,
+  "lon": 74.0,
+  "weight": 0.9426,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Ahmadnagar",
+  "lat": 19.5,
+  "lon": 74.25,
+  "weight": 0.9426,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Ahmadnagar",
+  "lat": 19.5,
+  "lon": 74.5,
+  "weight": 0.9426,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Ahmadnagar",
+  "lat": 19.5,
+  "lon": 74.75,
+  "weight": 0.9426,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Ahmadnagar",
+  "lat": 19.5,
+  "lon": 75.0,
+  "weight": 0.9426,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Ahmadnagar",
+  "lat": 19.5,
+  "lon": 75.25,
+  "weight": 0.9426,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Ahmadnagar",
+  "lat": 19.75,
+  "lon": 74.5,
+  "weight": 0.9412,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Akola",
+  "lat": 20.5,
+  "lon": 77.0,
+  "weight": 0.9367,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Akola",
+  "lat": 20.5,
+  "lon": 77.25,
+  "weight": 0.9367,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Akola",
+  "lat": 20.75,
+  "lon": 77.0,
+  "weight": 0.9351,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Akola",
+  "lat": 20.75,
+  "lon": 77.25,
+  "weight": 0.9351,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Akola",
+  "lat": 20.75,
+  "lon": 77.5,
+  "weight": 0.9351,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Akola",
+  "lat": 21.0,
+  "lon": 77.0,
+  "weight": 0.9336,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Amravati",
+  "lat": 20.75,
+  "lon": 77.75,
+  "weight": 0.9351,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Amravati",
+  "lat": 20.75,
+  "lon": 78.0,
+  "weight": 0.9351,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Amravati",
+  "lat": 20.75,
+  "lon": 78.25,
+  "weight": 0.9351,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Amravati",
+  "lat": 21.0,
+  "lon": 77.25,
+  "weight": 0.9336,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Amravati",
+  "lat": 21.0,
+  "lon": 77.5,
+  "weight": 0.9336,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Amravati",
+  "lat": 21.0,
+  "lon": 77.75,
+  "weight": 0.9336,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Amravati",
+  "lat": 21.0,
+  "lon": 78.0,
+  "weight": 0.9336,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Amravati",
+  "lat": 21.25,
+  "lon": 76.75,
+  "weight": 0.932,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Amravati",
+  "lat": 21.25,
+  "lon": 77.0,
+  "weight": 0.932,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Amravati",
+  "lat": 21.25,
+  "lon": 77.25,
+  "weight": 0.932,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Amravati",
+  "lat": 21.25,
+  "lon": 77.5,
+  "weight": 0.932,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Amravati",
+  "lat": 21.25,
+  "lon": 77.75,
+  "weight": 0.932,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Amravati",
+  "lat": 21.25,
+  "lon": 78.0,
+  "weight": 0.932,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Amravati",
+  "lat": 21.5,
+  "lon": 77.0,
+  "weight": 0.9304,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Amravati",
+  "lat": 21.5,
+  "lon": 77.25,
+  "weight": 0.9304,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Amravati",
+  "lat": 21.5,
+  "lon": 78.25,
+  "weight": 0.9304,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Aurangabad",
+  "lat": 19.5,
+  "lon": 75.5,
+  "weight": 0.9426,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Aurangabad",
+  "lat": 19.75,
+  "lon": 74.75,
+  "weight": 0.9412,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Aurangabad",
+  "lat": 19.75,
+  "lon": 75.0,
+  "weight": 0.9412,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Aurangabad",
+  "lat": 19.75,
+  "lon": 75.25,
+  "weight": 0.9412,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Aurangabad",
+  "lat": 19.75,
+  "lon": 75.5,
+  "weight": 0.9412,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Aurangabad",
+  "lat": 20.0,
+  "lon": 74.75,
+  "weight": 0.9397,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Aurangabad",
+  "lat": 20.0,
+  "lon": 75.0,
+  "weight": 0.9397,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Aurangabad",
+  "lat": 20.0,
+  "lon": 75.25,
+  "weight": 0.9397,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Aurangabad",
+  "lat": 20.0,
+  "lon": 75.5,
+  "weight": 0.9397,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Aurangabad",
+  "lat": 20.25,
+  "lon": 75.0,
+  "weight": 0.9382,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Aurangabad",
+  "lat": 20.25,
+  "lon": 75.25,
+  "weight": 0.9382,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Aurangabad",
+  "lat": 20.25,
+  "lon": 75.5,
+  "weight": 0.9382,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Aurangabad",
+  "lat": 20.5,
+  "lon": 75.25,
+  "weight": 0.9367,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Aurangabad",
+  "lat": 20.5,
+  "lon": 75.5,
+  "weight": 0.9367,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Aurangabad",
+  "lat": 20.5,
+  "lon": 75.75,
+  "weight": 0.9367,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Bhandara",
+  "lat": 20.75,
+  "lon": 79.75,
+  "weight": 0.9351,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Bhandara",
+  "lat": 21.0,
+  "lon": 79.75,
+  "weight": 0.9336,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Bhandara",
+  "lat": 21.0,
+  "lon": 80.0,
+  "weight": 0.9336,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Bhandara",
+  "lat": 21.25,
+  "lon": 79.75,
+  "weight": 0.932,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Bhandara",
+  "lat": 21.5,
+  "lon": 79.5,
+  "weight": 0.9304,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Bhandara",
+  "lat": 21.5,
+  "lon": 79.75,
+  "weight": 0.9304,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Bid",
+  "lat": 18.75,
+  "lon": 75.25,
+  "weight": 0.9469,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Bid",
+  "lat": 18.75,
+  "lon": 75.5,
+  "weight": 0.9469,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Bid",
+  "lat": 18.75,
+  "lon": 75.75,
+  "weight": 0.9469,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Bid",
+  "lat": 18.75,
+  "lon": 76.0,
+  "weight": 0.9469,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Bid",
+  "lat": 18.75,
+  "lon": 76.25,
+  "weight": 0.9469,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Bid",
+  "lat": 18.75,
+  "lon": 76.5,
+  "weight": 0.9469,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Bid",
+  "lat": 19.0,
+  "lon": 75.0,
+  "weight": 0.9455,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Bid",
+  "lat": 19.0,
+  "lon": 75.25,
+  "weight": 0.9455,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Bid",
+  "lat": 19.0,
+  "lon": 75.5,
+  "weight": 0.9455,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Bid",
+  "lat": 19.0,
+  "lon": 75.75,
+  "weight": 0.9455,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Bid",
+  "lat": 19.0,
+  "lon": 76.0,
+  "weight": 0.9455,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Bid",
+  "lat": 19.0,
+  "lon": 76.25,
+  "weight": 0.9455,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Bid",
+  "lat": 19.25,
+  "lon": 75.5,
+  "weight": 0.9441,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Bid",
+  "lat": 19.25,
+  "lon": 75.75,
+  "weight": 0.9441,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Bid",
+  "lat": 19.25,
+  "lon": 76.0,
+  "weight": 0.9441,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Buldana",
+  "lat": 20.0,
+  "lon": 76.0,
+  "weight": 0.9397,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Buldana",
+  "lat": 20.0,
+  "lon": 76.25,
+  "weight": 0.9397,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Buldana",
+  "lat": 20.0,
+  "lon": 76.5,
+  "weight": 0.9397,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Buldana",
+  "lat": 20.25,
+  "lon": 76.25,
+  "weight": 0.9382,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Buldana",
+  "lat": 20.25,
+  "lon": 76.5,
+  "weight": 0.9382,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Buldana",
+  "lat": 20.25,
+  "lon": 76.75,
+  "weight": 0.9382,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Buldana",
+  "lat": 20.5,
+  "lon": 76.0,
+  "weight": 0.9367,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Buldana",
+  "lat": 20.5,
+  "lon": 76.25,
+  "weight": 0.9367,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Buldana",
+  "lat": 20.5,
+  "lon": 76.5,
+  "weight": 0.9367,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Buldana",
+  "lat": 20.5,
+  "lon": 76.75,
+  "weight": 0.9367,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Buldana",
+  "lat": 20.75,
+  "lon": 76.0,
+  "weight": 0.9351,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Buldana",
+  "lat": 20.75,
+  "lon": 76.25,
+  "weight": 0.9351,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Buldana",
+  "lat": 20.75,
+  "lon": 76.5,
+  "weight": 0.9351,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Buldana",
+  "lat": 20.75,
+  "lon": 76.75,
+  "weight": 0.9351,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Buldana",
+  "lat": 21.0,
+  "lon": 76.5,
+  "weight": 0.9336,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Buldana",
+  "lat": 21.0,
+  "lon": 76.75,
+  "weight": 0.9336,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Chandrapur",
+  "lat": 19.75,
+  "lon": 79.0,
+  "weight": 0.9412,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Chandrapur",
+  "lat": 19.75,
+  "lon": 79.25,
+  "weight": 0.9412,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Chandrapur",
+  "lat": 19.75,
+  "lon": 79.5,
+  "weight": 0.9412,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Chandrapur",
+  "lat": 19.75,
+  "lon": 79.75,
+  "weight": 0.9412,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Chandrapur",
+  "lat": 20.0,
+  "lon": 79.25,
+  "weight": 0.9397,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Chandrapur",
+  "lat": 20.0,
+  "lon": 79.5,
+  "weight": 0.9397,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Chandrapur",
+  "lat": 20.0,
+  "lon": 79.75,
+  "weight": 0.9397,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Chandrapur",
+  "lat": 20.25,
+  "lon": 79.0,
+  "weight": 0.9382,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Chandrapur",
+  "lat": 20.25,
+  "lon": 79.25,
+  "weight": 0.9382,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Chandrapur",
+  "lat": 20.25,
+  "lon": 79.5,
+  "weight": 0.9382,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Chandrapur",
+  "lat": 20.25,
+  "lon": 79.75,
+  "weight": 0.9382,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Chandrapur",
+  "lat": 20.5,
+  "lon": 79.25,
+  "weight": 0.9367,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Chandrapur",
+  "lat": 20.5,
+  "lon": 79.5,
+  "weight": 0.9367,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Chandrapur",
+  "lat": 20.5,
+  "lon": 79.75,
+  "weight": 0.9367,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Dhule",
+  "lat": 20.75,
+  "lon": 74.75,
+  "weight": 0.9351,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Dhule",
+  "lat": 21.0,
+  "lon": 74.0,
+  "weight": 0.9336,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Dhule",
+  "lat": 21.0,
+  "lon": 74.25,
+  "weight": 0.9336,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Dhule",
+  "lat": 21.0,
+  "lon": 74.5,
+  "weight": 0.9336,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Dhule",
+  "lat": 21.0,
+  "lon": 74.75,
+  "weight": 0.9336,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Dhule",
+  "lat": 21.25,
+  "lon": 74.5,
+  "weight": 0.932,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Dhule",
+  "lat": 21.25,
+  "lon": 74.75,
+  "weight": 0.932,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Dhule",
+  "lat": 21.25,
+  "lon": 75.0,
+  "weight": 0.932,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Dhule",
+  "lat": 21.5,
+  "lon": 75.0,
+  "weight": 0.9304,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Gadchiroli",
+  "lat": 18.75,
+  "lon": 80.25,
+  "weight": 0.9469,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Gadchiroli",
+  "lat": 19.0,
+  "lon": 80.0,
+  "weight": 0.9455,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Gadchiroli",
+  "lat": 19.0,
+  "lon": 80.25,
+  "weight": 0.9455,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Gadchiroli",
+  "lat": 19.25,
+  "lon": 80.0,
+  "weight": 0.9441,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Gadchiroli",
+  "lat": 19.25,
+  "lon": 80.25,
+  "weight": 0.9441,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Gadchiroli",
+  "lat": 19.5,
+  "lon": 80.0,
+  "weight": 0.9426,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Gadchiroli",
+  "lat": 19.5,
+  "lon": 80.25,
+  "weight": 0.9426,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Gadchiroli",
+  "lat": 19.5,
+  "lon": 80.5,
+  "weight": 0.9426,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Gadchiroli",
+  "lat": 19.5,
+  "lon": 80.75,
+  "weight": 0.9426,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Gadchiroli",
+  "lat": 19.75,
+  "lon": 80.0,
+  "weight": 0.9412,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Gadchiroli",
+  "lat": 19.75,
+  "lon": 80.25,
+  "weight": 0.9412,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Gadchiroli",
+  "lat": 19.75,
+  "lon": 80.5,
+  "weight": 0.9412,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Gadchiroli",
+  "lat": 20.0,
+  "lon": 80.0,
+  "weight": 0.9397,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Gadchiroli",
+  "lat": 20.0,
+  "lon": 80.25,
+  "weight": 0.9397,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Gadchiroli",
+  "lat": 20.0,
+  "lon": 80.5,
+  "weight": 0.9397,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Gadchiroli",
+  "lat": 20.25,
+  "lon": 80.0,
+  "weight": 0.9382,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Gadchiroli",
+  "lat": 20.25,
+  "lon": 80.25,
+  "weight": 0.9382,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Gadchiroli",
+  "lat": 20.5,
+  "lon": 80.0,
+  "weight": 0.9367,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Gadchiroli",
+  "lat": 20.5,
+  "lon": 80.25,
+  "weight": 0.9367,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Gadchiroli",
+  "lat": 20.5,
+  "lon": 80.5,
+  "weight": 0.9367,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Gadchiroli",
+  "lat": 20.75,
+  "lon": 80.5,
+  "weight": 0.9351,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Gondiya",
+  "lat": 20.75,
+  "lon": 80.0,
+  "weight": 0.9351,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Gondiya",
+  "lat": 20.75,
+  "lon": 80.25,
+  "weight": 0.9351,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Gondiya",
+  "lat": 21.0,
+  "lon": 80.25,
+  "weight": 0.9336,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Gondiya",
+  "lat": 21.25,
+  "lon": 80.0,
+  "weight": 0.932,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Gondiya",
+  "lat": 21.25,
+  "lon": 80.25,
+  "weight": 0.932,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Gondiya",
+  "lat": 21.25,
+  "lon": 80.5,
+  "weight": 0.932,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Gondiya",
+  "lat": 21.5,
+  "lon": 80.0,
+  "weight": 0.9304,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Gondiya",
+  "lat": 21.5,
+  "lon": 80.25,
+  "weight": 0.9304,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Hingoli",
+  "lat": 19.5,
+  "lon": 77.0,
+  "weight": 0.9426,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Hingoli",
+  "lat": 19.5,
+  "lon": 77.25,
+  "weight": 0.9426,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Hingoli",
+  "lat": 19.75,
+  "lon": 76.75,
+  "weight": 0.9412,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Hingoli",
+  "lat": 19.75,
+  "lon": 77.0,
+  "weight": 0.9412,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Hingoli",
+  "lat": 19.75,
+  "lon": 77.25,
+  "weight": 0.9412,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Hingoli",
+  "lat": 20.0,
+  "lon": 77.0,
+  "weight": 0.9397,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Jalgaon",
+  "lat": 20.5,
+  "lon": 75.0,
+  "weight": 0.9367,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Jalgaon",
+  "lat": 20.75,
+  "lon": 75.0,
+  "weight": 0.9351,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Jalgaon",
+  "lat": 20.75,
+  "lon": 75.25,
+  "weight": 0.9351,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Jalgaon",
+  "lat": 20.75,
+  "lon": 75.5,
+  "weight": 0.9351,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Jalgaon",
+  "lat": 20.75,
+  "lon": 75.75,
+  "weight": 0.9351,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Jalgaon",
+  "lat": 21.0,
+  "lon": 75.0,
+  "weight": 0.9336,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Jalgaon",
+  "lat": 21.0,
+  "lon": 75.25,
+  "weight": 0.9336,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Jalgaon",
+  "lat": 21.0,
+  "lon": 75.5,
+  "weight": 0.9336,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Jalgaon",
+  "lat": 21.0,
+  "lon": 75.75,
+  "weight": 0.9336,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Jalgaon",
+  "lat": 21.0,
+  "lon": 76.0,
+  "weight": 0.9336,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Jalgaon",
+  "lat": 21.0,
+  "lon": 76.25,
+  "weight": 0.9336,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Jalgaon",
+  "lat": 21.25,
+  "lon": 75.25,
+  "weight": 0.932,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Jalgaon",
+  "lat": 21.25,
+  "lon": 75.5,
+  "weight": 0.932,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Jalgaon",
+  "lat": 21.25,
+  "lon": 75.75,
+  "weight": 0.932,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Jalgaon",
+  "lat": 21.25,
+  "lon": 76.0,
+  "weight": 0.932,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Jalna",
+  "lat": 19.5,
+  "lon": 75.75,
+  "weight": 0.9426,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Jalna",
+  "lat": 19.5,
+  "lon": 76.0,
+  "weight": 0.9426,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Jalna",
+  "lat": 19.5,
+  "lon": 76.25,
+  "weight": 0.9426,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Jalna",
+  "lat": 19.75,
+  "lon": 75.75,
+  "weight": 0.9412,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Jalna",
+  "lat": 19.75,
+  "lon": 76.0,
+  "weight": 0.9412,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Jalna",
+  "lat": 19.75,
+  "lon": 76.25,
+  "weight": 0.9412,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Jalna",
+  "lat": 20.0,
+  "lon": 75.75,
+  "weight": 0.9397,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Jalna",
+  "lat": 20.25,
+  "lon": 75.75,
+  "weight": 0.9382,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Jalna",
+  "lat": 20.25,
+  "lon": 76.0,
+  "weight": 0.9382,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Kolhapur",
+  "lat": 15.75,
+  "lon": 74.25,
+  "weight": 0.9625,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Kolhapur",
+  "lat": 16.0,
+  "lon": 74.25,
+  "weight": 0.9613,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Kolhapur",
+  "lat": 16.25,
+  "lon": 74.0,
+  "weight": 0.96,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Kolhapur",
+  "lat": 16.25,
+  "lon": 74.25,
+  "weight": 0.96,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Kolhapur",
+  "lat": 16.5,
+  "lon": 74.0,
+  "weight": 0.9588,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Kolhapur",
+  "lat": 16.5,
+  "lon": 74.25,
+  "weight": 0.9588,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Kolhapur",
+  "lat": 16.75,
+  "lon": 74.0,
+  "weight": 0.9576,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Kolhapur",
+  "lat": 16.75,
+  "lon": 74.25,
+  "weight": 0.9576,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Kolhapur",
+  "lat": 16.75,
+  "lon": 74.5,
+  "weight": 0.9576,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Latur",
+  "lat": 18.0,
+  "lon": 76.75,
+  "weight": 0.9511,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Latur",
+  "lat": 18.25,
+  "lon": 76.5,
+  "weight": 0.9497,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Latur",
+  "lat": 18.25,
+  "lon": 76.75,
+  "weight": 0.9497,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Latur",
+  "lat": 18.25,
+  "lon": 77.0,
+  "weight": 0.9497,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Latur",
+  "lat": 18.5,
+  "lon": 76.5,
+  "weight": 0.9483,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Latur",
+  "lat": 18.5,
+  "lon": 76.75,
+  "weight": 0.9483,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Latur",
+  "lat": 18.5,
+  "lon": 77.0,
+  "weight": 0.9483,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Latur",
+  "lat": 18.75,
+  "lon": 76.75,
+  "weight": 0.9469,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Latur",
+  "lat": 18.75,
+  "lon": 77.0,
+  "weight": 0.9469,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Mumbai",
+  "lat": 18.9807,
+  "lon": 72.8338,
+  "weight": 0.9456,
+  "fallback": 1
+ },
+ {
+  "state_code": "MH",
+  "district": "Mumbai Suburban",
+  "lat": 19.1393,
+  "lon": 72.8823,
+  "weight": 0.9447,
+  "fallback": 1
+ },
+ {
+  "state_code": "MH",
+  "district": "Nagpur",
+  "lat": 20.75,
+  "lon": 79.0,
+  "weight": 0.9351,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Nagpur",
+  "lat": 20.75,
+  "lon": 79.25,
+  "weight": 0.9351,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Nagpur",
+  "lat": 20.75,
+  "lon": 79.5,
+  "weight": 0.9351,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Nagpur",
+  "lat": 21.0,
+  "lon": 78.75,
+  "weight": 0.9336,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Nagpur",
+  "lat": 21.0,
+  "lon": 79.0,
+  "weight": 0.9336,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Nagpur",
+  "lat": 21.0,
+  "lon": 79.25,
+  "weight": 0.9336,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Nagpur",
+  "lat": 21.0,
+  "lon": 79.5,
+  "weight": 0.9336,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Nagpur",
+  "lat": 21.25,
+  "lon": 78.5,
+  "weight": 0.932,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Nagpur",
+  "lat": 21.25,
+  "lon": 78.75,
+  "weight": 0.932,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Nagpur",
+  "lat": 21.25,
+  "lon": 79.0,
+  "weight": 0.932,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Nagpur",
+  "lat": 21.25,
+  "lon": 79.25,
+  "weight": 0.932,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Nagpur",
+  "lat": 21.25,
+  "lon": 79.5,
+  "weight": 0.932,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Nagpur",
+  "lat": 21.5,
+  "lon": 78.5,
+  "weight": 0.9304,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Nagpur",
+  "lat": 21.5,
+  "lon": 79.0,
+  "weight": 0.9304,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Nagpur",
+  "lat": 21.5,
+  "lon": 79.25,
+  "weight": 0.9304,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Nanded",
+  "lat": 18.5,
+  "lon": 77.25,
+  "weight": 0.9483,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Nanded",
+  "lat": 18.5,
+  "lon": 77.5,
+  "weight": 0.9483,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Nanded",
+  "lat": 18.75,
+  "lon": 77.25,
+  "weight": 0.9469,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Nanded",
+  "lat": 18.75,
+  "lon": 77.5,
+  "weight": 0.9469,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Nanded",
+  "lat": 18.75,
+  "lon": 77.75,
+  "weight": 0.9469,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Nanded",
+  "lat": 19.0,
+  "lon": 77.25,
+  "weight": 0.9455,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Nanded",
+  "lat": 19.0,
+  "lon": 77.5,
+  "weight": 0.9455,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Nanded",
+  "lat": 19.0,
+  "lon": 77.75,
+  "weight": 0.9455,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Nanded",
+  "lat": 19.25,
+  "lon": 77.25,
+  "weight": 0.9441,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Nanded",
+  "lat": 19.25,
+  "lon": 77.5,
+  "weight": 0.9441,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Nanded",
+  "lat": 19.25,
+  "lon": 77.75,
+  "weight": 0.9441,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Nanded",
+  "lat": 19.5,
+  "lon": 77.5,
+  "weight": 0.9426,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Nanded",
+  "lat": 19.5,
+  "lon": 78.25,
+  "weight": 0.9426,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Nanded",
+  "lat": 19.75,
+  "lon": 78.0,
+  "weight": 0.9412,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Nanded",
+  "lat": 19.75,
+  "lon": 78.25,
+  "weight": 0.9412,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Nandurbar",
+  "lat": 21.25,
+  "lon": 74.0,
+  "weight": 0.932,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Nandurbar",
+  "lat": 21.25,
+  "lon": 74.25,
+  "weight": 0.932,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Nandurbar",
+  "lat": 21.5,
+  "lon": 74.5,
+  "weight": 0.9304,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Nandurbar",
+  "lat": 21.5,
+  "lon": 74.75,
+  "weight": 0.9304,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Nandurbar",
+  "lat": 21.75,
+  "lon": 74.0,
+  "weight": 0.9288,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Nandurbar",
+  "lat": 21.75,
+  "lon": 74.25,
+  "weight": 0.9288,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Nandurbar",
+  "lat": 21.75,
+  "lon": 74.5,
+  "weight": 0.9288,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Nashik",
+  "lat": 19.75,
+  "lon": 73.75,
+  "weight": 0.9412,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Nashik",
+  "lat": 19.75,
+  "lon": 74.0,
+  "weight": 0.9412,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Nashik",
+  "lat": 19.75,
+  "lon": 74.25,
+  "weight": 0.9412,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Nashik",
+  "lat": 20.0,
+  "lon": 73.5,
+  "weight": 0.9397,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Nashik",
+  "lat": 20.0,
+  "lon": 73.75,
+  "weight": 0.9397,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Nashik",
+  "lat": 20.0,
+  "lon": 74.0,
+  "weight": 0.9397,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Nashik",
+  "lat": 20.0,
+  "lon": 74.25,
+  "weight": 0.9397,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Nashik",
+  "lat": 20.0,
+  "lon": 74.5,
+  "weight": 0.9397,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Nashik",
+  "lat": 20.25,
+  "lon": 73.5,
+  "weight": 0.9382,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Nashik",
+  "lat": 20.25,
+  "lon": 73.75,
+  "weight": 0.9382,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Nashik",
+  "lat": 20.25,
+  "lon": 74.0,
+  "weight": 0.9382,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Nashik",
+  "lat": 20.25,
+  "lon": 74.25,
+  "weight": 0.9382,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Nashik",
+  "lat": 20.25,
+  "lon": 74.5,
+  "weight": 0.9382,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Nashik",
+  "lat": 20.25,
+  "lon": 74.75,
+  "weight": 0.9382,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Nashik",
+  "lat": 20.5,
+  "lon": 73.5,
+  "weight": 0.9367,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Nashik",
+  "lat": 20.5,
+  "lon": 73.75,
+  "weight": 0.9367,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Nashik",
+  "lat": 20.5,
+  "lon": 74.0,
+  "weight": 0.9367,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Nashik",
+  "lat": 20.5,
+  "lon": 74.25,
+  "weight": 0.9367,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Nashik",
+  "lat": 20.5,
+  "lon": 74.5,
+  "weight": 0.9367,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Nashik",
+  "lat": 20.5,
+  "lon": 74.75,
+  "weight": 0.9367,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Nashik",
+  "lat": 20.75,
+  "lon": 74.0,
+  "weight": 0.9351,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Nashik",
+  "lat": 20.75,
+  "lon": 74.25,
+  "weight": 0.9351,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Nashik",
+  "lat": 20.75,
+  "lon": 74.5,
+  "weight": 0.9351,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Osmanabad",
+  "lat": 17.75,
+  "lon": 76.25,
+  "weight": 0.9524,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Osmanabad",
+  "lat": 17.75,
+  "lon": 76.5,
+  "weight": 0.9524,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Osmanabad",
+  "lat": 18.0,
+  "lon": 76.25,
+  "weight": 0.9511,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Osmanabad",
+  "lat": 18.0,
+  "lon": 76.5,
+  "weight": 0.9511,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Osmanabad",
+  "lat": 18.25,
+  "lon": 75.5,
+  "weight": 0.9497,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Osmanabad",
+  "lat": 18.25,
+  "lon": 76.0,
+  "weight": 0.9497,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Osmanabad",
+  "lat": 18.25,
+  "lon": 76.25,
+  "weight": 0.9497,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Osmanabad",
+  "lat": 18.5,
+  "lon": 75.5,
+  "weight": 0.9483,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Osmanabad",
+  "lat": 18.5,
+  "lon": 75.75,
+  "weight": 0.9483,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Osmanabad",
+  "lat": 18.5,
+  "lon": 76.0,
+  "weight": 0.9483,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Osmanabad",
+  "lat": 18.5,
+  "lon": 76.25,
+  "weight": 0.9483,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Palghar",
+  "lat": 19.5,
+  "lon": 72.75,
+  "weight": 0.9426,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Palghar",
+  "lat": 19.5,
+  "lon": 73.0,
+  "weight": 0.9426,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Palghar",
+  "lat": 19.75,
+  "lon": 72.75,
+  "weight": 0.9412,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Palghar",
+  "lat": 19.75,
+  "lon": 73.0,
+  "weight": 0.9412,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Palghar",
+  "lat": 19.75,
+  "lon": 73.25,
+  "weight": 0.9412,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Palghar",
+  "lat": 19.75,
+  "lon": 73.5,
+  "weight": 0.9412,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Palghar",
+  "lat": 20.0,
+  "lon": 72.75,
+  "weight": 0.9397,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Palghar",
+  "lat": 20.0,
+  "lon": 73.0,
+  "weight": 0.9397,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Palghar",
+  "lat": 20.0,
+  "lon": 73.25,
+  "weight": 0.9397,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Parbhani",
+  "lat": 19.0,
+  "lon": 76.5,
+  "weight": 0.9455,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Parbhani",
+  "lat": 19.0,
+  "lon": 76.75,
+  "weight": 0.9455,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Parbhani",
+  "lat": 19.0,
+  "lon": 77.0,
+  "weight": 0.9455,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Parbhani",
+  "lat": 19.25,
+  "lon": 76.25,
+  "weight": 0.9441,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Parbhani",
+  "lat": 19.25,
+  "lon": 76.5,
+  "weight": 0.9441,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Parbhani",
+  "lat": 19.25,
+  "lon": 76.75,
+  "weight": 0.9441,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Parbhani",
+  "lat": 19.25,
+  "lon": 77.0,
+  "weight": 0.9441,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Parbhani",
+  "lat": 19.5,
+  "lon": 76.5,
+  "weight": 0.9426,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Parbhani",
+  "lat": 19.5,
+  "lon": 76.75,
+  "weight": 0.9426,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Parbhani",
+  "lat": 19.75,
+  "lon": 76.5,
+  "weight": 0.9412,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Pune",
+  "lat": 18.0,
+  "lon": 75.0,
+  "weight": 0.9511,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Pune",
+  "lat": 18.25,
+  "lon": 73.75,
+  "weight": 0.9497,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Pune",
+  "lat": 18.25,
+  "lon": 74.0,
+  "weight": 0.9497,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Pune",
+  "lat": 18.25,
+  "lon": 74.25,
+  "weight": 0.9497,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Pune",
+  "lat": 18.25,
+  "lon": 74.5,
+  "weight": 0.9497,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Pune",
+  "lat": 18.25,
+  "lon": 74.75,
+  "weight": 0.9497,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Pune",
+  "lat": 18.5,
+  "lon": 73.5,
+  "weight": 0.9483,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Pune",
+  "lat": 18.5,
+  "lon": 73.75,
+  "weight": 0.9483,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Pune",
+  "lat": 18.5,
+  "lon": 74.0,
+  "weight": 0.9483,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Pune",
+  "lat": 18.5,
+  "lon": 74.25,
+  "weight": 0.9483,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Pune",
+  "lat": 18.5,
+  "lon": 74.5,
+  "weight": 0.9483,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Pune",
+  "lat": 18.75,
+  "lon": 73.5,
+  "weight": 0.9469,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Pune",
+  "lat": 18.75,
+  "lon": 73.75,
+  "weight": 0.9469,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Pune",
+  "lat": 18.75,
+  "lon": 74.0,
+  "weight": 0.9469,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Pune",
+  "lat": 18.75,
+  "lon": 74.25,
+  "weight": 0.9469,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Pune",
+  "lat": 19.0,
+  "lon": 73.75,
+  "weight": 0.9455,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Pune",
+  "lat": 19.0,
+  "lon": 74.0,
+  "weight": 0.9455,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Pune",
+  "lat": 19.25,
+  "lon": 73.75,
+  "weight": 0.9441,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Pune",
+  "lat": 19.25,
+  "lon": 74.0,
+  "weight": 0.9441,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Raigarh",
+  "lat": 18.0,
+  "lon": 73.5,
+  "weight": 0.9511,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Raigarh",
+  "lat": 18.25,
+  "lon": 73.0,
+  "weight": 0.9497,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Raigarh",
+  "lat": 18.25,
+  "lon": 73.25,
+  "weight": 0.9497,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Raigarh",
+  "lat": 18.25,
+  "lon": 73.5,
+  "weight": 0.9497,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Raigarh",
+  "lat": 18.5,
+  "lon": 73.0,
+  "weight": 0.9483,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Raigarh",
+  "lat": 18.5,
+  "lon": 73.25,
+  "weight": 0.9483,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Raigarh",
+  "lat": 18.75,
+  "lon": 73.0,
+  "weight": 0.9469,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Raigarh",
+  "lat": 18.75,
+  "lon": 73.25,
+  "weight": 0.9469,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Raigarh",
+  "lat": 19.0,
+  "lon": 73.25,
+  "weight": 0.9455,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Raigarh",
+  "lat": 19.0,
+  "lon": 73.5,
+  "weight": 0.9455,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Ratnagiri",
+  "lat": 16.75,
+  "lon": 73.5,
+  "weight": 0.9576,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Ratnagiri",
+  "lat": 16.75,
+  "lon": 73.75,
+  "weight": 0.9576,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Ratnagiri",
+  "lat": 17.0,
+  "lon": 73.5,
+  "weight": 0.9563,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Ratnagiri",
+  "lat": 17.0,
+  "lon": 73.75,
+  "weight": 0.9563,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Ratnagiri",
+  "lat": 17.25,
+  "lon": 73.25,
+  "weight": 0.955,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Ratnagiri",
+  "lat": 17.25,
+  "lon": 73.5,
+  "weight": 0.955,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Ratnagiri",
+  "lat": 17.5,
+  "lon": 73.25,
+  "weight": 0.9537,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Ratnagiri",
+  "lat": 17.5,
+  "lon": 73.5,
+  "weight": 0.9537,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Ratnagiri",
+  "lat": 17.75,
+  "lon": 73.25,
+  "weight": 0.9524,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Ratnagiri",
+  "lat": 17.75,
+  "lon": 73.5,
+  "weight": 0.9524,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Ratnagiri",
+  "lat": 18.0,
+  "lon": 73.25,
+  "weight": 0.9511,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Sangli",
+  "lat": 16.75,
+  "lon": 74.75,
+  "weight": 0.9576,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Sangli",
+  "lat": 17.0,
+  "lon": 74.0,
+  "weight": 0.9563,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Sangli",
+  "lat": 17.0,
+  "lon": 74.25,
+  "weight": 0.9563,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Sangli",
+  "lat": 17.0,
+  "lon": 74.5,
+  "weight": 0.9563,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Sangli",
+  "lat": 17.0,
+  "lon": 74.75,
+  "weight": 0.9563,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Sangli",
+  "lat": 17.0,
+  "lon": 75.0,
+  "weight": 0.9563,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Sangli",
+  "lat": 17.0,
+  "lon": 75.25,
+  "weight": 0.9563,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Sangli",
+  "lat": 17.0,
+  "lon": 75.5,
+  "weight": 0.9563,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Sangli",
+  "lat": 17.25,
+  "lon": 74.5,
+  "weight": 0.955,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Sangli",
+  "lat": 17.25,
+  "lon": 74.75,
+  "weight": 0.955,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Satara",
+  "lat": 17.25,
+  "lon": 73.75,
+  "weight": 0.955,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Satara",
+  "lat": 17.25,
+  "lon": 74.0,
+  "weight": 0.955,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Satara",
+  "lat": 17.25,
+  "lon": 74.25,
+  "weight": 0.955,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Satara",
+  "lat": 17.5,
+  "lon": 73.75,
+  "weight": 0.9537,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Satara",
+  "lat": 17.5,
+  "lon": 74.0,
+  "weight": 0.9537,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Satara",
+  "lat": 17.5,
+  "lon": 74.25,
+  "weight": 0.9537,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Satara",
+  "lat": 17.5,
+  "lon": 74.5,
+  "weight": 0.9537,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Satara",
+  "lat": 17.5,
+  "lon": 74.75,
+  "weight": 0.9537,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Satara",
+  "lat": 17.75,
+  "lon": 73.75,
+  "weight": 0.9524,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Satara",
+  "lat": 17.75,
+  "lon": 74.0,
+  "weight": 0.9524,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Satara",
+  "lat": 17.75,
+  "lon": 74.25,
+  "weight": 0.9524,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Satara",
+  "lat": 17.75,
+  "lon": 74.5,
+  "weight": 0.9524,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Satara",
+  "lat": 17.75,
+  "lon": 74.75,
+  "weight": 0.9524,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Satara",
+  "lat": 18.0,
+  "lon": 73.75,
+  "weight": 0.9511,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Satara",
+  "lat": 18.0,
+  "lon": 74.0,
+  "weight": 0.9511,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Satara",
+  "lat": 18.0,
+  "lon": 74.25,
+  "weight": 0.9511,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Satara",
+  "lat": 18.0,
+  "lon": 74.5,
+  "weight": 0.9511,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Sindhudurg",
+  "lat": 15.75,
+  "lon": 73.75,
+  "weight": 0.9625,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Sindhudurg",
+  "lat": 15.75,
+  "lon": 74.0,
+  "weight": 0.9625,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Sindhudurg",
+  "lat": 16.0,
+  "lon": 73.5,
+  "weight": 0.9613,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Sindhudurg",
+  "lat": 16.0,
+  "lon": 73.75,
+  "weight": 0.9613,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Sindhudurg",
+  "lat": 16.0,
+  "lon": 74.0,
+  "weight": 0.9613,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Sindhudurg",
+  "lat": 16.25,
+  "lon": 73.5,
+  "weight": 0.96,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Sindhudurg",
+  "lat": 16.25,
+  "lon": 73.75,
+  "weight": 0.96,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Sindhudurg",
+  "lat": 16.5,
+  "lon": 73.5,
+  "weight": 0.9588,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Sindhudurg",
+  "lat": 16.5,
+  "lon": 73.75,
+  "weight": 0.9588,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Solapur",
+  "lat": 17.25,
+  "lon": 75.0,
+  "weight": 0.955,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Solapur",
+  "lat": 17.25,
+  "lon": 75.25,
+  "weight": 0.955,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Solapur",
+  "lat": 17.25,
+  "lon": 75.5,
+  "weight": 0.955,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Solapur",
+  "lat": 17.5,
+  "lon": 75.0,
+  "weight": 0.9537,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Solapur",
+  "lat": 17.5,
+  "lon": 75.25,
+  "weight": 0.9537,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Solapur",
+  "lat": 17.5,
+  "lon": 75.5,
+  "weight": 0.9537,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Solapur",
+  "lat": 17.5,
+  "lon": 75.75,
+  "weight": 0.9537,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Solapur",
+  "lat": 17.5,
+  "lon": 76.0,
+  "weight": 0.9537,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Solapur",
+  "lat": 17.5,
+  "lon": 76.25,
+  "weight": 0.9537,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Solapur",
+  "lat": 17.75,
+  "lon": 75.0,
+  "weight": 0.9524,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Solapur",
+  "lat": 17.75,
+  "lon": 75.25,
+  "weight": 0.9524,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Solapur",
+  "lat": 17.75,
+  "lon": 75.5,
+  "weight": 0.9524,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Solapur",
+  "lat": 17.75,
+  "lon": 75.75,
+  "weight": 0.9524,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Solapur",
+  "lat": 17.75,
+  "lon": 76.0,
+  "weight": 0.9524,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Solapur",
+  "lat": 18.0,
+  "lon": 74.75,
+  "weight": 0.9511,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Solapur",
+  "lat": 18.0,
+  "lon": 75.25,
+  "weight": 0.9511,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Solapur",
+  "lat": 18.0,
+  "lon": 75.5,
+  "weight": 0.9511,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Solapur",
+  "lat": 18.0,
+  "lon": 75.75,
+  "weight": 0.9511,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Solapur",
+  "lat": 18.0,
+  "lon": 76.0,
+  "weight": 0.9511,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Solapur",
+  "lat": 18.25,
+  "lon": 75.0,
+  "weight": 0.9497,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Solapur",
+  "lat": 18.25,
+  "lon": 75.25,
+  "weight": 0.9497,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Solapur",
+  "lat": 18.25,
+  "lon": 75.75,
+  "weight": 0.9497,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Solapur",
+  "lat": 18.5,
+  "lon": 75.25,
+  "weight": 0.9483,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Thane",
+  "lat": 19.25,
+  "lon": 73.0,
+  "weight": 0.9441,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Thane",
+  "lat": 19.25,
+  "lon": 73.25,
+  "weight": 0.9441,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Thane",
+  "lat": 19.25,
+  "lon": 73.5,
+  "weight": 0.9441,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Thane",
+  "lat": 19.5,
+  "lon": 73.25,
+  "weight": 0.9426,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Thane",
+  "lat": 19.5,
+  "lon": 73.5,
+  "weight": 0.9426,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Wardha",
+  "lat": 20.5,
+  "lon": 78.75,
+  "weight": 0.9367,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Wardha",
+  "lat": 20.5,
+  "lon": 79.0,
+  "weight": 0.9367,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Wardha",
+  "lat": 20.75,
+  "lon": 78.5,
+  "weight": 0.9351,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Wardha",
+  "lat": 20.75,
+  "lon": 78.75,
+  "weight": 0.9351,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Wardha",
+  "lat": 21.0,
+  "lon": 78.25,
+  "weight": 0.9336,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Wardha",
+  "lat": 21.0,
+  "lon": 78.5,
+  "weight": 0.9336,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Wardha",
+  "lat": 21.25,
+  "lon": 78.25,
+  "weight": 0.932,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Washim",
+  "lat": 20.0,
+  "lon": 76.75,
+  "weight": 0.9397,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Washim",
+  "lat": 20.0,
+  "lon": 77.25,
+  "weight": 0.9397,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Washim",
+  "lat": 20.25,
+  "lon": 77.0,
+  "weight": 0.9382,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Washim",
+  "lat": 20.25,
+  "lon": 77.25,
+  "weight": 0.9382,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Washim",
+  "lat": 20.25,
+  "lon": 77.5,
+  "weight": 0.9382,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Washim",
+  "lat": 20.5,
+  "lon": 77.5,
+  "weight": 0.9367,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Yavatmal",
+  "lat": 19.5,
+  "lon": 77.75,
+  "weight": 0.9426,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Yavatmal",
+  "lat": 19.5,
+  "lon": 78.0,
+  "weight": 0.9426,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Yavatmal",
+  "lat": 19.75,
+  "lon": 77.5,
+  "weight": 0.9412,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Yavatmal",
+  "lat": 19.75,
+  "lon": 77.75,
+  "weight": 0.9412,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Yavatmal",
+  "lat": 20.0,
+  "lon": 77.5,
+  "weight": 0.9397,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Yavatmal",
+  "lat": 20.0,
+  "lon": 77.75,
+  "weight": 0.9397,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Yavatmal",
+  "lat": 20.0,
+  "lon": 78.0,
+  "weight": 0.9397,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Yavatmal",
+  "lat": 20.0,
+  "lon": 78.25,
+  "weight": 0.9397,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Yavatmal",
+  "lat": 20.0,
+  "lon": 78.5,
+  "weight": 0.9397,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Yavatmal",
+  "lat": 20.0,
+  "lon": 78.75,
+  "weight": 0.9397,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Yavatmal",
+  "lat": 20.0,
+  "lon": 79.0,
+  "weight": 0.9397,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Yavatmal",
+  "lat": 20.25,
+  "lon": 77.75,
+  "weight": 0.9382,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Yavatmal",
+  "lat": 20.25,
+  "lon": 78.0,
+  "weight": 0.9382,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Yavatmal",
+  "lat": 20.25,
+  "lon": 78.25,
+  "weight": 0.9382,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Yavatmal",
+  "lat": 20.25,
+  "lon": 78.5,
+  "weight": 0.9382,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Yavatmal",
+  "lat": 20.25,
+  "lon": 78.75,
+  "weight": 0.9382,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Yavatmal",
+  "lat": 20.5,
+  "lon": 77.75,
+  "weight": 0.9367,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Yavatmal",
+  "lat": 20.5,
+  "lon": 78.0,
+  "weight": 0.9367,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Yavatmal",
+  "lat": 20.5,
+  "lon": 78.25,
+  "weight": 0.9367,
+  "fallback": 0
+ },
+ {
+  "state_code": "MH",
+  "district": "Yavatmal",
+  "lat": 20.5,
+  "lon": 78.5,
+  "weight": 0.9367,
+  "fallback": 0
+ }
+]
